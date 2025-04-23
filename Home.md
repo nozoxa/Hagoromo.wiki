@@ -1,5 +1,14 @@
-# 羽衣の使い方
+# Hagoromo の使い方
 
+![ss_00](https://github.com/user-attachments/assets/bf6220db-3554-4181-a604-5d46eda004f1)
+
+<br/>
+
+　**Hagoromo** は **Anim Node** として実装しています。
+
+　ここではノードの設定方法について説明します。
+
+<br/>
 <br/>
 
 ---
