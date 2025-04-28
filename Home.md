@@ -17,6 +17,25 @@
 
 <br/>
 
+　**▼ Hagoromo ノードを配置する**
+
+<br/>
+
+　　　![ss_00](https://github.com/user-attachments/assets/b2106609-d974-47e7-b8b2-410ff9f4109d)
+
+<br/>
+
+　　　　Anim BP を開きます。
+
+　　　　Anim Graph Node Editor にて適当な位置で右クリックします。
+
+　　　　検索ボックスに **hagoromo** と入力します。
+
+　　　　検索結果として出力される **Hagoromo** を選択します
+
+<br/>
+<br/>
+
 　**▼ 物理シミュレーションを適用したいチェーンを設定する**
 
 
