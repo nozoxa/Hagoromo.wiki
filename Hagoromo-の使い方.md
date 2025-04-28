@@ -1,5 +1,6 @@
-![ss_00](https://github.com/user-attachments/assets/bf6220db-3554-4181-a604-5d46eda004f1)
+<img src="https://github.com/user-attachments/assets/bf6220db-3554-4181-a604-5d46eda004f1" width="80%" />
 
+<br/>
 <br/>
 
 　**Hagoromo** は **Anim Node** として実装しています。
@@ -8,8 +9,12 @@
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ---
+
+<br/>
 
 ## 基本設定 :
 
@@ -72,7 +77,7 @@
 
 <br/>
 
-　　　　　![ss_03](https://github.com/user-attachments/assets/9b0a6b2d-b573-4203-82e2-c31e044ee2d0)
+　　　　　<img src="https://github.com/user-attachments/assets/9b0a6b2d-b573-4203-82e2-c31e044ee2d0" width="40%" />
 
 <br/>
 <br/>
@@ -88,7 +93,7 @@
 
 <br/>
 
-　　　　　![ss_04](https://github.com/user-attachments/assets/1c866649-16fd-4f30-94e4-6b720dc7a821)
+　　　　　<img src="https://github.com/user-attachments/assets/1c866649-16fd-4f30-94e4-6b720dc7a821" width="40%" />
 
 <br/>
 <br/>
@@ -114,7 +119,7 @@
 
 　髪やクロスが貫通して見えるかと思います。
 
-　物理の調整方法や貫通を防止する方法について **「 応用設定 」** で説明します。
+　物理の調整方法や貫通を防止する方法については以降の項目で解説します。
 
 <br/>
 <br/>
@@ -123,26 +128,49 @@
 
 ---
 
-## 応用設定 :
+<br/>
+
+## 当たり判定の設定 :
 
 <br/>
 
-　**▼ ボディコライダを設定してキャラクターへの貫通を防止する**
+　**▼ ボディコライダを設定して揺れ物の貫通を防止する**
 
 <br/>
-<br/>
 
-　**▼ クロスシミュレーション用のコンストレイントを有効にする**
-
-<br/>
-<br/>
-
-　**▼ コンストレイントの強弱を調整する**
+　　　**( 1 ) 物理アセットを作成する**　　　
 
 <br/>
 <br/>
 
-　**▼ アニメーションポーズを維持しながら物理を適用する**
+　　　　　<img src="https://github.com/user-attachments/assets/affb4aa0-fefc-402d-9a03-ecb114a5433d" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　　**Hagoromo** でボディコライダの設定は **Unreal Engine** の **物理アセット** で行います。
+
+<br/>
+<br/>
+
+　　　**( 2 ) Hagoromo ノード > Hagoromo Body Collider Settings に物理アセットをセットする**　
+　
+<br/>
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/39793861-7ef1-404b-aa8a-2185ccb6cb3d" width="50%" />
+
+<br/>
+<br/>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　**▼ チェーンのコライダのサイズを調整する**
+
+<br/>
 
 <br/>
 <br/>
@@ -151,7 +179,51 @@
 
 ---
 
-## ボーン単位でパラメータを調整する方法 :
+<br/>
+
+## 物理挙動の調整 :
+
+<br/>
+
+　**▼ 摩擦で質感を調整する**
+
+<br/>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　**▼ アクターの "移動" によって発生する力を調整する**
+
+<br/>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　**▼ アクターの "回転" によって発生する力を抑制する**
+
+<br/>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　**▼ ボーンの "移動" によって発生する力を抑制する**
+
+<br/>
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　**▼ ボーンの "回転" によって発生する力を抑制する**
+
+<br/>
 
 <br/>
 <br/>
@@ -159,6 +231,8 @@
 <br/>
 
 ---
+
+<br/>
 
 ## 暴れの改善 :
 
@@ -232,6 +306,17 @@
 <br/>
 
 　**▼ エッジコライダを有効にする**
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+---
+
+## ボーン単位でパラメータを調整する方法 :
+
+<br/>
 
 <br/>
 <br/>
