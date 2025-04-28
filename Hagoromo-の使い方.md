@@ -60,6 +60,7 @@
 <br/>
 
 　　　**( 2 ) Detailsパネル >> Hagoromo Chain Settings の + ボタンを押下します**
+
 <br/>
 
 　　　　　![ss_01](https://github.com/user-attachments/assets/fb3893ed-d6fc-432a-8570-7fcf6d423c1f)
@@ -75,6 +76,23 @@
 
 <br/>
 <br/>
+
+　　　**( 4 ) コンパイルします**
+
+<br/>
+
+　　　　　![ss_04](https://github.com/user-attachments/assets/1c866649-16fd-4f30-94e4-6b720dc7a821)
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　基本設定は以上です。
+
+　この時点でスケルタルメッシュやアクターを動かすことで、物理シミュレーションが行われることを確認できるかと思われます。
+
+
 
 <br/>
 <br/>
