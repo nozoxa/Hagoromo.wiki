@@ -138,12 +138,13 @@
 
 <br/>
 
-　　　**( 1 ) 物理アセットを作成する**　　　
+　　　**( 1 ) 物理アセットを作成します**　　　
 
 <br/>
 <br/>
+<br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/affb4aa0-fefc-402d-9a03-ecb114a5433d" width="50%" />
+　　　　　<img src="https://github.com/user-attachments/assets/affb4aa0-fefc-402d-9a03-ecb114a5433d" width="60%" />
 
 <br/>
 <br/>
@@ -153,15 +154,20 @@
 <br/>
 <br/>
 
-　　　**( 2 ) Hagoromo ノード > Hagoromo Body Collider Settings に物理アセットをセットする**　
-　
-<br/>
-<br/>
-
-　　　　　<img src="https://github.com/user-attachments/assets/39793861-7ef1-404b-aa8a-2185ccb6cb3d" width="50%" />
+　　　**( 2 ) Hagoromo ノード > Hagoromo Body Collider Settings に物理アセットをセットします**　
 
 <br/>
 <br/>
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/39793861-7ef1-404b-aa8a-2185ccb6cb3d" width="60%" />
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　　　**( 3 ) コンパイルします**
 
 <br/>
 <br/>
@@ -171,6 +177,14 @@
 　**▼ チェーンのコライダのサイズを調整する**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/cff4cb11-5168-435d-a018-77d1aaa6acea" width="50%" />
+
+<br/>
+<br/>
+
+　　　　シミュレーション対象のボーンには上記画像のようなスフィアの当たり判定が自動で割り当てられます。
+　　　　
 
 <br/>
 <br/>
