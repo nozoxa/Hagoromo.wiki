@@ -19,17 +19,31 @@
 
 <br/>
 
-　　　![ss_00](https://github.com/user-attachments/assets/b2106609-d974-47e7-b8b2-410ff9f4109d)
+　　　**( 1 ) Anim BP を開きます**
 
 <br/>
 
-　　　　Anim BP を開きます。
+　　　**( 2 ) Anim Graph Node Editor にて適当な位置で右クリックします**
 
-　　　　Anim Graph Node Editor にて適当な位置で右クリックします。
+<br/>
 
-　　　　検索ボックスに **hagoromo** と入力します。
+　　　**( 3 ) 検索ボックスに **hagoromo** と入力します**
 
-　　　　検索結果として出力される **Hagoromo** を選択します
+<br/>
+
+　　　　　![ss_02](https://github.com/user-attachments/assets/3c1d8b2e-81e3-4fef-bf8b-579bc0d66f94)
+
+<br/>
+<br/>
+
+　　　**( 4 ) 検索結果として出力される **Hagoromo** を選択します**
+
+<br/>
+
+　　　　　![ss_00](https://github.com/user-attachments/assets/b2106609-d974-47e7-b8b2-410ff9f4109d)
+
+<br/>
+<br/>
 
 <br/>
 <br/>
