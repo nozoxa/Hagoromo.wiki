@@ -77,7 +77,7 @@
 
 <br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/9b0a6b2d-b573-4203-82e2-c31e044ee2d0" width="40%" />
+　　　　　<img src="https://github.com/user-attachments/assets/9b0a6b2d-b573-4203-82e2-c31e044ee2d0" width="50%" />
 
 <br/>
 <br/>
@@ -93,7 +93,7 @@
 
 <br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/1c866649-16fd-4f30-94e4-6b720dc7a821" width="40%" />
+　　　　　<img src="https://github.com/user-attachments/assets/1c866649-16fd-4f30-94e4-6b720dc7a821" width="50%" />
 
 <br/>
 <br/>
@@ -150,6 +150,8 @@
 <br/>
 
 　　　　　　**Hagoromo** でボディコライダの設定は **Unreal Engine** の **物理アセット** で行います。
+
+　　　　　　注意点として現時点では **スフィア、カプセル** の 2 種類のみサポートしています。
 
 <br/>
 <br/>
@@ -258,6 +260,19 @@
 　**▼ 摩擦で質感を調整する**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/145f200b-02b9-47d0-89a6-535d646bd2ea" width="50%" />
+
+<br/>
+<br/>
+
+　　　ノードの **Friction** から **0.0 ～ 1.0** の間でコントロールできます。
+
+　　　摩擦はボディコライダとボーンのスフィアコライダが衝突した場合に働きます。
+
+　　　摩擦が大きいほどザラザラとした表面に抵抗のあるような質感を表現できます。
+
+　　　反対に低い場合はツルツル、スベスベとした印象を与えるでしょう。
 
 <br/>
 <br/>
