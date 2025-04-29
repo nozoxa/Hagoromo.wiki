@@ -199,12 +199,12 @@
 
 　　　　この判定が **ボディコライダ** と衝突し、外側に押し出されることで揺れ物の貫通が防止されています。
 
-　　　　スフィアの半径は *BoneSphereColliderRadius > Radius* にて変更可能です。
+　　　　スフィアの半径は **BoneSphereColliderRadius > Radius** にて変更可能です。
 
 <br/>
 <br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/029d738e-2637-440a-9ca5-c6917183f54f" width="40%" />
+　　　　　<img src="https://github.com/user-attachments/assets/029d738e-2637-440a-9ca5-c6917183f54f" width="45%" />
 
 <br/>
 <br/>
