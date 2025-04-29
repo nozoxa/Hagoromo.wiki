@@ -219,8 +219,9 @@
 <br/>
 <br/>
 
-　　　**※このようなケースではスフィアの半径を大きくすると貫通が改善されます**
-　　　<img src="https://github.com/user-attachments/assets/bf29c287-fab0-47d4-9c3f-9923e8d9d964" width="50%" />
+　　　　　　　**※このようなケースではスフィアの半径を大きくすると貫通が改善されます**
+
+　　　　　　　<img src="https://github.com/user-attachments/assets/bf29c287-fab0-47d4-9c3f-9923e8d9d964" width="50%" />
 
 <br/>
 <br/>
@@ -232,11 +233,11 @@
 <br/>
 <br/>
 
-　　　**※このようなケースでもスフィアの半径を大きくして隙間を減らすことで、貫通を改善できます**
+　　　　　　　**※このようなケースでもスフィアの半径を大きくして隙間を減らすことで、貫通を改善できます**
 
-　　　　**または処理負荷が増加してしまいますが、エッジの判定を有効にすることでも問題に対応できます**
+　　　　　　　　**または処理負荷が増加してしまいますが、エッジの判定を有効にすることでも問題に対応できます**
 
-　　　<img src="https://github.com/user-attachments/assets/f9b0d838-bc41-4bd2-9471-63b2dc3b947a" width="50%" />
+　　　　　　　<img src="https://github.com/user-attachments/assets/f9b0d838-bc41-4bd2-9471-63b2dc3b947a" width="50%" />
 
 <br/>
 <br/>
