@@ -322,6 +322,44 @@
 　**▼ 剛性を調整する**
 
 <br/>
+
+　　　剛性は揺れ物の固さを表します。
+
+　　　**Hagoromo** では以下を参考に設定を行います。
+
+<br/>
+
+**※1**
+
+| 材質  | 剛性 |
+| ------------- | ------------- |
+| コンクリート | 1.0 |
+| 木材  | 0.24 |
+| レザー  | 0.004 |
+| 腱  | 0.002 |
+| ゴム  | 0.00004 |
+| 筋  | 0.0000002 |
+| 脂肪  | 0.00000004 |
+
+<br/>
+<br/>
+
+　　　これはあくまでも目安になります。
+
+　　　最終的には見た目に納得できるものを設定してください。
+
+　　　デフォルトでは **レザー** が設定されています。
+
+<br/>
+<br/>
+
+　**※1**
+
+　　　値については **XPBD** の考案者の一人である **Miles Macklin** 氏の記事を参考にしてください。
+
+　　　https://blog.mmacklin.com/2016/10/12/xpbd-slides-and-stiffness/
+
+<br/>
 <br/>
 <br/>
 <br/>
@@ -557,7 +595,7 @@
 <br/>
 <br/>
 
-　　　　　剛性は **Shear Stiffness** で変更できます。
+　　　　　補正の強弱は **Shear Stiffness** で調節できます。
 
 <br/>
 <br/>
@@ -585,12 +623,12 @@
 
 　　　　　　**※クロスを横から見た図です。間隔を空けて距離拘束を行うことで自然な垂れ具合を表現できます。**
 
-　　　　　　<img src="https://github.com/user-attachments/assets/a060f458-0861-4c01-bf03-00f89baafac2" width="50%" />
+　　　　　　<img src="https://github.com/user-attachments/assets/a060f458-0861-4c01-bf03-00f89baafac2" width="60%" />
 
 <br/>
 <br/>
 
-　　　　　剛性は **Vertical/Horizontal Bend Stiffness** で変更できます
+　　　　　補正の強弱は **Vertical/Horizontal Bend Stiffness** で調節できます。
 
 <br/>
 <br/>
