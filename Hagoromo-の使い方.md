@@ -445,7 +445,38 @@
 
 <br/>
 
+　　　　<img src="https://github.com/user-attachments/assets/f31af836-79bf-4dfc-b616-31e61970e8c3" width="50%" />
+
+<br/>
+<br/>
+
 　　　　　これは横方向の **Structural** に該当します。
+
+　　　　　**Use Horizontal Structural Constraint** にチェックを入れることで制約が有効になります。
+
+<br/>
+<br/>
+
+　　　　　**[ ループ構造の対応 ]**
+
+<br/>
+
+　　　　　　<img src="https://github.com/user-attachments/assets/889dc594-2260-4863-ae72-e0201515d44d" width="50%" />
+
+<br/>
+<br/>
+　　　　　　　シミュレーション対象がスカートのように横方向にループした構造の場合は、
+
+　　　　　　　追加で **Loop Horizontal Structure** にもチェックを入れてください。
+
+<br/>
+
+　　　　　　<img src="https://github.com/user-attachments/assets/593e85c0-bf64-40c1-b875-4a91a9453ea5" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　　　これにより、最初のチェーンと最後のチェーンにも横方向の距離拘束が追加されます。
 
 <br/>
 <br/>
