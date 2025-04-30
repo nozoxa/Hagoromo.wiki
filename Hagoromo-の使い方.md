@@ -527,7 +527,16 @@
 
 　　　　　**Use Vertical/Horizontal Bend Constraint** にチェックを入れることで拘束が有効になります。
 
-　　　　　**Bend** はクロスの "曲げ具合" を調節します。
+　　　　　**Bend** はクロスの "曲がり具合" を補正します。
+
+<br/>
+
+　　　　　　**※クロスを横から見た図です。間隔を空けて距離拘束を行うことで自然な垂れ具合を表現できます。**
+
+　　　　　　<img src="https://github.com/user-attachments/assets/a060f458-0861-4c01-bf03-00f89baafac2" width="50%" />
+
+<br/>
+<br/>
 
 　　　　　剛性は **Vertical/Horizontal Bend Stiffness** で変更できます
 
