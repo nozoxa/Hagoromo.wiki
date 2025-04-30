@@ -471,7 +471,7 @@
 
 <br/>
 
-　　　　　　<img src="https://github.com/user-attachments/assets/593e85c0-bf64-40c1-b875-4a91a9453ea5" width="50%" />
+　　　　　　<img src="https://github.com/user-attachments/assets/593e85c0-bf64-40c1-b875-4a91a9453ea5" width="60%" />
 
 <br/>
 <br/>
@@ -487,7 +487,16 @@
 
 <br/>
 
+　　　　<img src="https://github.com/user-attachments/assets/e34cf3ab-88e1-4b88-88d1-2334a79ecac8" width="60%" />
+
+<br/>
+<br/>
+
 　　　　　これは **Shear** に該当します。
+
+　　　　　**Use Shear Constraint** にチェックを入れることで拘束が有効になります。
+
+　　　　　剛性は **Shear Stiffness** で調整できます。
 
 <br/>
 <br/>
