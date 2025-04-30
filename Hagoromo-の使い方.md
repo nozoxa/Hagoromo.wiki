@@ -623,7 +623,7 @@
 
 　　　　　　**※クロスを横から見た図です。間隔を空けて距離拘束を行うことで自然な垂れ具合を表現できます。**
 
-　　　　　　<img src="https://github.com/user-attachments/assets/a060f458-0861-4c01-bf03-00f89baafac2" width="60%" />
+　　　　　　<img src="https://github.com/user-attachments/assets/0b5cbe6a-2909-49fe-bda0-695c6cf52671" width="60%" />
 
 <br/>
 <br/>
