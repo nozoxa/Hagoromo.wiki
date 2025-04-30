@@ -496,7 +496,14 @@
 
 　　　　　**Use Shear Constraint** にチェックを入れることで拘束が有効になります。
 
-　　　　　**Shear** はクロスのねじれ具合を調節します。
+　　　　　**Shear** はクロスの "歪み" の補正を行います。
+
+<br/>
+
+　　　　　　<img src="https://github.com/user-attachments/assets/cf14d5fc-e6b2-482c-bb37-046c007dd54b" width="50%" />
+
+<br/>
+<br/>
 
 　　　　　剛性は **Shear Stiffness** で変更できます。
 
@@ -516,11 +523,11 @@
 
 　　　　　これは **Bend** に該当します。
 
-　　　　　**Structural** 同様に垂直、水平方向で個別に設定できますが、ほぼ同じであるため、まとめて説明します。
+　　　　　**Structural** 同様に垂直・水平方向で個別に設定できますが、ほぼ同じであるため、まとめて説明します。
 
 　　　　　**Use Vertical/Horizontal Bend Constraint** にチェックを入れることで拘束が有効になります。
 
-　　　　　**Bend** はクロスの曲げ具合を調節します。
+　　　　　**Bend** はクロスの "曲げ具合" を調節します。
 
 　　　　　剛性は **Vertical/Horizontal Bend Stiffness** で変更できます
 
