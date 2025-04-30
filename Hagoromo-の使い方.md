@@ -211,6 +211,33 @@
 <br/>
 <br/>
 
+　　　**( 4 ) Hagoromo Debug Visualizer > ShowBodyCollider ボタンを押下します**
+
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/0eb57a12-55bd-4f6e-aefa-7cbb9da4fedd" width="60%" />
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　　　**( 5 ) 物理アセットのコライダがデバッグ描画されることを確認します**
+
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/0c888a72-c4f1-429b-8331-fae2f35f695b" width="60%" />
+
+<br/>
+<br/>
+
+　　　　　　　デバッグ描画が正常に行われている場合は、 **Hagoromo** が物理アセットをロードできていることを意味します。
+
+<br/>
+<br/>
+<br/>
+<br/>
+
 　**▼ チェーンのコライダのサイズを調整する**
 
 <br/>
