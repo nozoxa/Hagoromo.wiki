@@ -746,7 +746,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/7f4eaa11-38d5-4e32-868e-d94f9f0eb244" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/ec79fb4c-fc62-42ec-9525-bad90b47d66a" width="50%" />
 
 <br/>
 <br/>
@@ -834,7 +834,11 @@
 
 　　ボーン単位の調整は **カーブ** で行います。
 
-　　基本的に各パラメータには **Multiplier Cuver** が用意されています。
+　　基本的に各パラメータには **Multiplier Cuver** という名前のカーブを用意しています。
+
+　　**縦軸** はパラメータに **除算** する値です。
+
+　　横軸
 
 <br/>
 <br/>
