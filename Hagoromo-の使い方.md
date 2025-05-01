@@ -702,7 +702,7 @@
 <br/>
 <br/>
 
-　　　　　距離は *Anim Pose Constraint Movable Radius > Radius* で指定します。
+　　　　　距離は **Anim Pose Constraint Movable Radius > Radius** で指定します。
 　　
 <br/>
 
