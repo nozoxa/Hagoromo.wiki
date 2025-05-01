@@ -746,7 +746,16 @@
 
 <br/>
 
+　　　<img src="https://github.com/user-attachments/assets/7f4eaa11-38d5-4e32-868e-d94f9f0eb244" width="50%" />
 
+<br/>
+<br/>
+
+　　　　　**Anim Pose Constraint Movalbe Radius** の **角度版** です。
+
+　　　　　アニメーションポーズ( ボーン )を基準にどれだけ曲げることができるかを設定します。
+
+　　　　　角度は度数法で指定します。
 
 <br/>
 <br/>
@@ -754,6 +763,8 @@
 <br/>
 
 　　**▼ アニメーションポーズからの平面制約**
+
+<br/>
 
 <br/>
 <br/>
