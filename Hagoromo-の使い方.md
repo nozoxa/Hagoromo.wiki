@@ -746,7 +746,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/54402840-8131-486d-aa4e-9f4c7444df14" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/7f4eaa11-38d5-4e32-868e-d94f9f0eb244" width="50%" />
 
 <br/>
 <br/>
@@ -779,7 +779,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/fd48b580-0822-4971-b6dc-1f546bd1887f" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/fd48b580-0822-4971-b6dc-1f546bd1887f" width="70%" />
 
 <br/>
 <br/>
@@ -807,7 +807,7 @@
 <br/>
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/39007115-50c9-435d-9f5b-59d05ab4ca8f" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/39007115-50c9-435d-9f5b-59d05ab4ca8f" width="60%" />
 
 <br/>
 <br/>
@@ -859,6 +859,10 @@
 <br/>
 
 　**▼ 摩擦を大きくする**
+
+<br/>
+
+　　　　
 
 <br/>
 <br/>
@@ -980,6 +984,15 @@
 　**▼ Hagoromo ノードが検索結果に出てきません**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/fe225579-018c-4869-a230-ba4e4a911aff" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　**Hagoromo** プラグインが有効になっているか確認してください。
+
+<br/>
 <br/>
 <br/>
 <br/>
@@ -987,11 +1000,31 @@
 　**▼ 効果が分からないパラメータがあります**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/8ecb4113-c349-4a9e-bc74-1c4592797df0" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　パラメータをマウスオーバーすることで説明文がポップアップします。
+
+<br/>
 <br/>
 <br/>
 <br/>
 
 　**▼ シミュレーション対象のボーンが見つからずコンパイルエラーが発生します**
+
+<br/>
+
+　　　<img src="https://github.com/user-attachments/assets/be47337e-0cd8-4b4e-87c7-0c76a3325fd1" width="50%" />
+
+<br/>
+<br/>
+
+　　　**Hagoromo** はボーンの有無を正確に判定するためにプレビューメッシュのスケルトンを参照しています。
+
+　　　**Anim BP** のプレビューメッシュが意図通りになっているか確認してください。
 
 <br/>
 <br/>
