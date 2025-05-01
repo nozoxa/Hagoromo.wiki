@@ -81,7 +81,7 @@
 
 <br/>
 
-**　　　　※当該 Wiki ではこれを単に ノード と呼称していることがあります。**
+　　　　**※当該 Wiki ではこれを単に ノード と呼称していることがあります。**
 
 　　　　　![ss_00](https://github.com/user-attachments/assets/78b5b104-3e87-4466-89da-676c6d59583a)
 
@@ -879,6 +879,13 @@
 　　**▼ チェーンに含まれるボーン単位で細かく調整する**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/d574fb3b-4d5c-4a4c-9cc3-05a60d663f70" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　こちらは **Hagoromo Chain Settings** のカーブで行います。
 
 <br/>
 <br/>
