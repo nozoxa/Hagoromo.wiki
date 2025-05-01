@@ -687,6 +687,45 @@
 　　**▼ アニメーションポーズからの距離制約**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/da022512-248d-4a4a-955c-598cd29d0027" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　この拘束はアニメーションポーズ( ボーン )からの離れられる距離を設定します。
+
+<br/>
+
+　　　　　　<img src="https://github.com/user-attachments/assets/77f7aa33-b5a7-4b0f-85fe-2ef9fbf53fbd" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　距離は *Anim Pose Constraint Movable Radius > Radius* で指定します。
+　　
+<br/>
+
+　　　　　　<img src="https://github.com/user-attachments/assets/8605dab1-7eb2-4b1c-a9f3-b9441a981b4a" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　画像の赤色のボーンはシミュレーション中のポーズ( ボーン )を表しています。
+
+　　　　　シミュレーション中のボーンが **Radius** よりも離れたとき、拘束が起動して
+
+　　　　　**Radius** で定義された可動域に位置を戻します。
+
+　　　　　**Radius** がほとんど **0** に近い場合、シミュレーション結果はほぼアニメーションポーズに一致します。
+
+　　　　　また、拘束によって位置を戻す速度は **Damping** を通じて調整することができます。
+
+　　　　　**Damping** を大きくすることで遅延してアニメーションポーズに近づくようになります。
+
+　　　　　動きに緩急を付けたい場合は **Damping** を **0** より大きくすると良いでしょう。
+
+<br/>
 <br/>
 <br/>
 <br/>
