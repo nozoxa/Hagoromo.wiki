@@ -211,18 +211,29 @@
 <br/>
 <br/>
 
-　　　**( 4 ) Hagoromo Debug Visualizer > ShowBodyCollider ボタンを押下します**
+　　　**( 4 ) Hagoromo Debug Visualizer を開きます**
 
 <br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/0eb57a12-55bd-4f6e-aefa-7cbb9da4fedd" width="60%" />
+　　　　　<img src="https://github.com/user-attachments/assets/0eb57a12-55bd-4f6e-aefa-7cbb9da4fedd" width="75%" />
 
 <br/>
 <br/>
 <br/>
 <br/>
 
-　　　**( 5 ) 物理アセットのコライダがデバッグ描画されることを確認します**
+　　　**( 5 ) ShowBodyCollider ボタンを押下します**
+
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/472caba8-8ca0-4c69-a10b-0786228f393a" width="85%" />
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　　　**( 6 ) 物理アセットのコライダがデバッグ描画されることを確認します**
 
 <br/>
 
@@ -231,7 +242,7 @@
 <br/>
 <br/>
 
-　　　　　　　デバッグ描画が正常に行われている場合は物理アセットの設定が成功しています。
+　　　　　　　デバッグ描画が正常に行われている場合は物理アセットの設定がうまくいっています。
 
 <br/>
 <br/>
@@ -659,7 +670,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/69d618ed-6696-4798-a9a4-4aa110aa771d" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/69d618ed-6696-4798-a9a4-4aa110aa771d" width="60%" />
 
 <br/>
 <br/>
