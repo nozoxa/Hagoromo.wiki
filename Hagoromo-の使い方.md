@@ -1001,7 +1001,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/8ecb4113-c349-4a9e-bc74-1c4592797df0" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/8ecb4113-c349-4a9e-bc74-1c4592797df0" width="70%" />
 
 <br/>
 <br/>
@@ -1017,7 +1017,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/be47337e-0cd8-4b4e-87c7-0c76a3325fd1" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/be47337e-0cd8-4b4e-87c7-0c76a3325fd1" width="70%" />
 
 <br/>
 <br/>
