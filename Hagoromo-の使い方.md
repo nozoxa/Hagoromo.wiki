@@ -844,7 +844,7 @@
 
 <br/>
 
-　　　　
+　　　<img src="https://github.com/user-attachments/assets/3a0a1f99-418c-4fec-8235-7f342267e3e2" width="65%" />
 
 <br/>
 <br/>
@@ -862,8 +862,14 @@
 
 <br/>
 
-　　　これはおおまかな調整に向いており、ノードの 
+　　　<img src="https://github.com/user-attachments/assets/67876914-8331-47c4-a1ae-c1375f55a127" width="50%" />
 
+<br/>
+<br/>
+
+　　　　　これはおおまかな調整に向いており、ノードの **Hagoromo General Settings** に含まれている
+
+　　　　　カーブで行います。
 
 <br/>
 <br/>
