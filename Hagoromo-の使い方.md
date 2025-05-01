@@ -746,14 +746,23 @@
 
 <br/>
 
+　　　<img src="https://github.com/user-attachments/assets/54402840-8131-486d-aa4e-9f4c7444df14" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　**Use Anim Pose Constraint Limit Angle** を **ON** にすると当該拘束が有効になります。
+
+　　　　　**Anim Pose Constraint Movalbe Radius** の **角度版** です。
+
+　　　　　アニメーションポーズ( ボーン )を基準にどれだけ曲げられるかを制約します。
+<br/>
+<br/>
+
 　　　<img src="https://github.com/user-attachments/assets/7f4eaa11-38d5-4e32-868e-d94f9f0eb244" width="50%" />
 
 <br/>
 <br/>
-
-　　　　　**Anim Pose Constraint Movalbe Radius** の **角度版** です。
-
-　　　　　アニメーションポーズ( ボーン )を基準にどれだけ曲げられるかを指定します。
 
 　　　　　角度は **Angle** に度数法で指定します。
 
