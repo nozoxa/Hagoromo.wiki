@@ -889,6 +889,18 @@
 
 <br/>
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/4eadba38-8304-4eb7-aeb4-d4b2025e881e" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　**Override XXX** にチェックを入れるとチェーン単位のプロパティが有効になり、
+
+　　　　　**Hagoromo General Settings** のプロパティを上書きします。
+
+<br/>
+<br/>
 <br/>
 <br/>
 
