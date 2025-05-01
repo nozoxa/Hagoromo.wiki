@@ -688,6 +688,16 @@
 
 <br/>
 
+　　　<img src="https://github.com/user-attachments/assets/afd154b6-c0dc-42bf-b2ed-fcf899075f4e" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　**Use Anim Pose Constraint Movalbe Radius** にチェックを入れることで当該拘束が利用可能になります。
+
+<br/>
+<br/>
+
 　　　<img src="https://github.com/user-attachments/assets/da022512-248d-4a4a-955c-598cd29d0027" width="50%" />
 
 <br/>
@@ -696,6 +706,7 @@
 　　　　　この拘束はアニメーションポーズ( ボーン )からの離れられる距離を設定します。
 
 <br/>
+<br/>
 
 　　　　　　<img src="https://github.com/user-attachments/assets/77f7aa33-b5a7-4b0f-85fe-2ef9fbf53fbd" width="30%" />
 
@@ -703,7 +714,8 @@
 <br/>
 
 　　　　　距離は **Anim Pose Constraint Movable Radius > Radius** で指定します。
-　　
+
+<br/>
 <br/>
 
 　　　　　　<img src="https://github.com/user-attachments/assets/8605dab1-7eb2-4b1c-a9f3-b9441a981b4a" width="65%" />
@@ -731,6 +743,10 @@
 <br/>
 
 　　**▼ アニメーションポーズからの角度制約**
+
+<br/>
+
+
 
 <br/>
 <br/>
