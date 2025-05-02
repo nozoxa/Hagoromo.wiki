@@ -844,7 +844,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/200edc6b-ef9d-4eaa-889e-38b7329c6a84" width="65%" />
+　　　<img src="https://github.com/user-attachments/assets/3a0a1f99-418c-4fec-8235-7f342267e3e2" width="75%" />
 
 <br/>
 <br/>
@@ -862,7 +862,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/67876914-8331-47c4-a1ae-c1375f55a127" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/67876914-8331-47c4-a1ae-c1375f55a127" width="60%" />
 
 <br/>
 <br/>
@@ -870,6 +870,8 @@
 　　　　　これはおおまかな調整に向いており、ノードの **Hagoromo General Settings** に含まれている
 
 　　　　　カーブで行います。
+
+　　　　　ここでのパラメータ変更は **Hagoromo Chain Settings** に登録されている **すべてのボーン** に影響があります。
 
 <br/>
 <br/>
@@ -880,7 +882,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/d574fb3b-4d5c-4a4c-9cc3-05a60d663f70" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/d574fb3b-4d5c-4a4c-9cc3-05a60d663f70" width="60%" />
 
 <br/>
 <br/>
@@ -890,14 +892,23 @@
 <br/>
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/4eadba38-8304-4eb7-aeb4-d4b2025e881e" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/4eadba38-8304-4eb7-aeb4-d4b2025e881e" width="60%" />
 
 <br/>
 <br/>
 
-　　　　　**Override XXX** にチェックを入れるとチェーン単位のプロパティが有効になり、
+　　　　　**Override XXX** にチェックを入れるとチェーン単位のパラメータ設定が有効になり、
 
-　　　　　**Hagoromo General Settings** のプロパティを上書きします。
+　　　　　**Hagoromo General Settings** のパラメータを上書きします。
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　調整のフローは様々あるかと思われますが、まずは **Hagoromo General Settings** でざっくり調整し、
+
+　挙動がいまひとつなチェーンを **Hagoromo Chain Settings > *Override XXX** で詰めていくのが良いかと思われます。
 
 <br/>
 <br/>
