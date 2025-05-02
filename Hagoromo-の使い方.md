@@ -1100,7 +1100,16 @@
 
 <br/>
 
-　　　
+　　　<img src="https://github.com/user-attachments/assets/fb8a12da-f9f0-40f6-839d-f1e5714d2cf7" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　処理負荷は上がってしまいますが **Use Edige Collider** にチェックを入れることで、
+
+　　　　　ボーンとボーンの間に線分のコライダが生成されるようになります。
+
+　　　　　このコライダによってより貫通が防止されます。
 
 <br/>
 <br/>
