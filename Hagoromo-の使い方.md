@@ -844,7 +844,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/0345f539-63f0-40e2-b272-0e8998915168" width="75%" />
+　　　<img src="https://github.com/user-attachments/assets/3a0a1f99-418c-4fec-8235-7f342267e3e2" width="75%" />
 
 <br/>
 <br/>
@@ -908,7 +908,7 @@
 
 　調整のフローは様々あるかと思われますが、まずは **Hagoromo General Settings** でざっくり調整し、
 
-　挙動がいまひとつなチェーンを **Hagoromo Chain Settings > *Override XXX** で詰めていくのが良いかと思われます。
+　挙動がいまひとつなチェーンを **Hagoromo Chain Settings > Override XXX** で詰めていくのが良いかと思われます。
 
 <br/>
 <br/>
@@ -926,6 +926,25 @@
 　**▼ 許容深度を増やして押し出しによって発生する力を抑える**
 
 <br/>
+
+　　　<img src="https://github.com/user-attachments/assets/6882818f-269b-49ce-9c6e-e6a4d91edd46" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　許容深度は **Collider Penetration Depth** で指定します。
+
+<br/>
+<br/>
+
+　　　<img src="https://github.com/user-attachments/assets/6614fa26-2559-4771-9f9c-f092227a88c6" width="75%" />
+
+<br/>
+<br/>
+
+　　　　　若干のコライダのめり込みを許容することで、押し出し時に発生する力が弱まるかつ、
+
+　　　　　しばらくの間めり込みが維持されるためコライダの **分離 → 侵入 → 分離 → 侵入...** による振動が改善されます。
 
 <br/>
 <br/>
