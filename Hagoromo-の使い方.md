@@ -1048,7 +1048,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/c9c6c88c-375f-401c-9572-0d64aba6c062" width="60%" />
+　　　<img src="https://github.com/user-attachments/assets/c9c6c88c-375f-401c-9572-0d64aba6c062" width="70%" />
 
 <br/>
 <br/>
@@ -1060,7 +1060,8 @@
 　　　　　　**( 1 )**
 
 　　　　　　　　平面の原点とするボーンを指定できます。
-　　　　　　　　指定がない場合はスケルトンメッシュのピボットが原点になります。
+
+　　　　　　　　指定がない場合は **スケルトンメッシュのピボット** が原点になります。
 
 <br/>
 <br/>
@@ -1088,7 +1089,7 @@
 
 　　　　　黒色の矢印が押し出し方向を表しています。
 
-　　　　　デバッグ描画は **Show Plane Colliders** ボタンを押下することで表示できます。
+　　　　　デバッグ描画は **Show Plane Colliders** ボタンを押下することで表示されます。
 
 <br/>
 <br/>
