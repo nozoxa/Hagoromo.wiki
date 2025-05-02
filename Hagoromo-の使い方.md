@@ -1137,10 +1137,12 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/9bcdd23e-78ee-4cda-824c-da68a9ddb9b7" width="50%" />
+　　　<img src="https://github.com/user-attachments/assets/9bcdd23e-78ee-4cda-824c-da68a9ddb9b7" width="70%" />
 
 <br/>
 <br/>
+
+　　　　　これはモデルやアニメーションデータの修正が必要になります。
 
 　　　　　画像のようにボディとシミュレーション対象のチェーンの間の隙間を広げることで、
 
