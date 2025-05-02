@@ -1188,6 +1188,20 @@
 
 <br/>
 
+| ボタン  | コマンド | 説明 |
+| ------------- | ------------- | ------------- |
+| Show Bone Collider | p.Hagoromo.ShowBoneColliders | 物理アセットで指定されたボディコライダを表示します |
+| Show Body Collider  | p.Hagoromo.ShowBodyCollider | シミュレーション対象のスフィアコライダを表示します |
+| ShowPlaneColliders  | p.Hagoromo.ShowPlaneColliders | 平面コライダを表示します |
+| ShowStructures  | p.Hagoromo.ShowStructures | 上下左右の距離拘束を表示します |
+| ShowShearStructures  | p.Hagoromo.ShowShearStructures | 対角線の距離拘束を表示します |
+| ShowFixedBledns  | p.Hagoromo.ShowFixedBlends | 固定点の情報を表示します |
+| ShowAnimPoseMovableRadiuses  | p.Hagoromo.ShowAnimPoseMovableRadiusConstraint | アニメーションポーズからの可動域を表示します |
+| ShowAnimPoseLimitAngles  | p.Hagoromo.ShowAnimPoseLimitAngleConstraint | アニメーションポーズからの制限角度を表示します |
+| ShowAnimPosePlanarAxes  | p.Hagoromo.ShowAnimPosePlanarConstraint | アニメーションポーズからの平面拘束を表示します |
+| ShowRelativeLimitAngle  | p.Hagoromo.ShowRelativeLimitAngleConstraint | 親ボーンからの相対角度拘束を表示します |
+| ShowVelocities  | p.Hagoromo.ShowVelocities | 速度情報を表示します |
+
 <br/>
 <br/>
 <br/>
