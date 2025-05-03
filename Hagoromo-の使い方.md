@@ -217,7 +217,7 @@
 
 <br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/0eb57a12-55bd-4f6e-aefa-7cbb9da4fedd" width="75%" />
+　　　　　<img src="https://github.com/user-attachments/assets/0eb57a12-55bd-4f6e-aefa-7cbb9da4fedd" width="85%" />
 
 <br/>
 <br/>
@@ -228,7 +228,7 @@
 
 <br/>
 
-　　　　　<img src="https://github.com/user-attachments/assets/472caba8-8ca0-4c69-a10b-0786228f393a" width="85%" />
+　　　　　<img src="https://github.com/user-attachments/assets/472caba8-8ca0-4c69-a10b-0786228f393a" width="95%" />
 
 <br/>
 <br/>
