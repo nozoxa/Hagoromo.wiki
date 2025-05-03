@@ -1245,8 +1245,8 @@
 
 | ボタン  | コマンド | 説明 |
 | ------------- | ------------- | ------------- |
-| Show Bone Collider | p.Hagoromo.ShowBoneColliders | 物理アセットで指定されたボディコライダを表示します |
-| Show Body Collider  | p.Hagoromo.ShowBodyCollider | シミュレーション対象のスフィアコライダを表示します |
+| ShowBoneCollider | p.Hagoromo.ShowBoneColliders | 物理アセットで指定されたボディコライダを表示します |
+| ShowBodyCollider  | p.Hagoromo.ShowBodyCollider | シミュレーション対象のスフィアコライダを表示します |
 | ShowPlaneColliders  | p.Hagoromo.ShowPlaneColliders | 平面コライダを表示します |
 | ShowStructures  | p.Hagoromo.ShowStructures | 上下左右の距離拘束を表示します |
 | ShowShearStructures  | p.Hagoromo.ShowShearStructures | 対角線の距離拘束を表示します |
