@@ -603,7 +603,7 @@
 
 <br/>
 
-　　　　　　<img src="https://github.com/user-attachments/assets/cf14d5fc-e6b2-482c-bb37-046c007dd54b" width="50%" />
+　　　　　　<img src="https://github.com/user-attachments/assets/cf14d5fc-e6b2-482c-bb37-046c007dd54b" width="60%" />
 
 <br/>
 <br/>
@@ -636,7 +636,7 @@
 
 　　　　　　**※クロスを横から見た図です。間隔を空けて距離拘束を行うことで自然な垂れ具合を表現できます。**
 
-　　　　　　<img src="https://github.com/user-attachments/assets/0b5cbe6a-2909-49fe-bda0-695c6cf52671" width="60%" />
+　　　　　　<img src="https://github.com/user-attachments/assets/0b5cbe6a-2909-49fe-bda0-695c6cf52671" width="70%" />
 
 <br/>
 <br/>
