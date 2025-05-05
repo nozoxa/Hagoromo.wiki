@@ -983,7 +983,7 @@
 <br/>
 <br/>
 
-　　　　　　**( 1 ) ノードの Hagoromo Animation Curve Number** にカーブ識別番号を設定します**
+　　　　　　**( 1 ) ノードの Hagoromo Animation Curve Number にカーブ識別番号を設定します**
 
 <br/>
 
