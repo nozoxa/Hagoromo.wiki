@@ -374,6 +374,8 @@
 
 　　　https://blog.mmacklin.com/2016/10/12/xpbd-slides-and-stiffness/
 
+　　　**Hagoromo** では扱いやすいように **0.0 ～ 1.0** にマッピングしています。
+
 <br/>
 <br/>
 <br/>
