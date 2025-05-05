@@ -954,6 +954,61 @@
 
 <br/>
 
+## アニメーションカーブで物理のブレンド率を調整する方法 :
+
+<br/>
+
+　　**▼ AnimBP内の全てのノードのブレンド率を調整する**
+
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/0c870a36-7e22-4d27-8d35-5c3e28ed2b46" width="50%" />
+
+<br/>
+<br/>
+
+　　　　　　**Hagoromo_Alpha** カーブを追加してブレンドを調整するだけです。
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　　**▼ AnimBP内の特定のノードのブレンドを調整する**
+
+<br/>
+
+　　　　　こちらの手法では "髪だけ物理を切りたい"、のようなことがアニメーションカーブから設定できます。
+
+<br/>
+<br/>
+
+　　　　　　**( 1 ) ノードの Hagoromo Animation Curve Number** にカーブ識別番号を設定します**
+
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/71e1bb67-b670-47c5-bb75-86b77ea27fbe" width="50%" />
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+　　　　　　**( 2 ) Hagoromo_Alpha_識別番号 のカーブでブレンド率を調整します**
+
+<br/>
+
+　　　　　<img src="https://github.com/user-attachments/assets/2f623435-ffbd-4217-adb4-5b3e4882fb4a" width="50%" />
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+---
+
+<br/>
+
 ## 振動の改善策 :
 
 <br/>
