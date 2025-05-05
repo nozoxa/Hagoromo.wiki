@@ -1383,7 +1383,7 @@
 
 <br/>
 
-　　　<img src="https://github.com/user-attachments/assets/b903fa82-5034-46bd-96b4-220710a9727e" width="70%" />
+　　　<img src="https://github.com/user-attachments/assets/b903fa82-5034-46bd-96b4-220710a9727e" width="85%" />
 
 <br/>
 <br/>
